@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вишлист</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Вишлист</h1>
+
+    <!-- Форма добавления записи -->
+    <form id="item-form" class="card" autocomplete="off">
+      <input id="title" type="text" placeholder="Название *" required maxlength="200">
+      <input id="url" type="url" placeholder="Ссылка">
+      <input id="price" type="number" step="0.01" min="0" placeholder="Цена, руб.">
+      <textarea id="note" placeholder="Заметка" rows="2"></textarea>
+      <button type="submit">Добавить</button>
+      <p id="error" class="error" hidden></p>
+    </form>
+
+    <!-- Список записей и итоговая сумма -->
+    <section class="card">
+      <div class="summary">
+        <span>Итого, руб.:</span>
+        <strong id="total">0.00</strong>
+      </div>
+      <ul id="items" class="items"></ul>
+      <p id="empty" class="empty" hidden>Пока пусто. Добавьте первую запись.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
