@@ -1,0 +1,7 @@
+FROM debian:bookworm
+WORKDIR /src
+COPY . .
+RUN apt-get update && apt-get install -y build-essential cmake git ca-certificates pkg-config libpqxx-dev curl
+RUN cmake -S backend -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build --parallel 2
+EXPOSE 8080
+CMD ["/src/build/wishlist_backend"]

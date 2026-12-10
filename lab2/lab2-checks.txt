@@ -1,0 +1,55 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261208063109
+Имя пользователя: DESKTOP-MSKK2U0\letkh
+Запуск от имени пользователя: DESKTOP-MSKK2U0\letkh
+Имя конфигурации: 
+Компьютер: DESKTOP-MSKK2U0 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\letkh\Downloads\check-lab2.ps1
+ИД процесса: 8244
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+
+Container user: wishlist
+
+
+bad: 128,56 s
+good: 16,88 s
+
+
+
+created_at : 2026-12-08 03:40:05.999182+00
+id         : 1
+note       :
+price      :
+title      : Lab 2 persistence 2026-12-08T06:40:03
+url        :
+
+
+
+
+
+created_at : 2026-12-08 03:40:05.999182+00
+id         : 1
+note       :
+price      :
+title      : Lab 2 persistence 2026-12-08T06:40:03
+url        :
+
+[{"created_at":"2026-12-08 03:40:05.999182+00","id":1,"note":null,"price":null,"title":"Lab 2 persistence 2026-12-08T06:40:03","url":null}]
+
+DNS probe exit code: 1
+
+TCP probe exit code: 1
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261208064024
+**********************

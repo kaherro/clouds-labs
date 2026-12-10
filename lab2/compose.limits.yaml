@@ -1,0 +1,10 @@
+services:
+  frontend:
+    cpus: "${FRONTEND_CPUS:-0.25}"
+    mem_limit: 64m
+  backend:
+    cpus: "${BACKEND_CPUS:-0.50}"
+    mem_limit: "${BACKEND_MEMORY:-256m}"
+  db:
+    cpus: "${DB_CPUS:-0.50}"
+    mem_limit: 256m
