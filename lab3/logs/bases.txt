@@ -1,0 +1,42 @@
+buildpack-deps@sha256:7b33840603e93b1a5ce7bcca1ea536e8bfcc2c2916f176a361641678fb125e4a
+HIGH=566 CRITICAL=20
+BLOCK
+libaom3	CVE-2023-6879
+libglib2.0-0	CVE-2026-58016
+libglib2.0-bin	CVE-2026-58016
+libglib2.0-data	CVE-2026-58016
+libglib2.0-dev	CVE-2026-58016
+libglib2.0-dev-bin	CVE-2026-58016
+libopenexr-3-1-30	CVE-2023-5841
+libopenexr-3-1-30	CVE-2026-42216
+libopenexr-3-1-30	CVE-2026-42217
+libopenexr-dev	CVE-2023-5841
+libopenexr-dev	CVE-2026-42216
+libopenexr-dev	CVE-2026-42217
+libsqlite3-0	CVE-2025-7458
+libsqlite3-dev	CVE-2025-7458
+libxml2	CVE-2026-6653
+libxml2-dev	CVE-2026-6653
+linux-libc-dev	CVE-2026-143060
+openssh-client	CVE-2026-60002
+zlib1g	CVE-2023-45853
+zlib1g-dev	CVE-2023-45853
+
+debian@sha256:d5d3f9c23164ea16f31852f95bd5959aad1c5e854332fe00f7b3a20fcc9f635c
+HIGH=44 CRITICAL=6
+BLOCK
+libgnutls30	CVE-2026-33845	3.7.9-2+deb12u7
+libgnutls30	CVE-2026-42010	3.7.9-2+deb12u7
+perl-base	CVE-2026-13221	5.36.0-7+deb12u4
+perl-base	CVE-2026-42496	5.36.0-7+deb12u4
+perl-base	CVE-2026-8376	5.36.0-7+deb12u4
+zlib1g	CVE-2023-45853
+
+debian@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c
+HIGH=11 CRITICAL=1
+BLOCK
+zlib1g	CVE-2023-45853
+
+debian@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
+HIGH=52 CRITICAL=0
+PASS
