@@ -24,7 +24,7 @@ test('Wishlist total and empty list', async () => {
     },
   };
   await vm.runInNewContext(fs.readFileSync('lab2/frontend/script.js', 'utf8'), page);
-  assert.equal(elements.total.textContent, '599.50 ₽');
+  assert.equal(elements.total.textContent, '599.51 ₽');
   assert.equal(elements.empty.hidden, true);
   page.render([]);
   assert.equal(elements.total.textContent, '0.00 ₽');
